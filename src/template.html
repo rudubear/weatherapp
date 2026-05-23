@@ -1,26 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurant</title>
-</head>
-<body>
-    <div id = "bodyContent">
-        <header>
-            <nav>
-                <button id="btn_Home">Home</button>
-                <button id="btn_Menu">Menu</button>
-                <button id="btn_About">About</button>
-            </nav>
-        </header>
-        <div id = "content">
-            
-        </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <div id="bodyContent">
+      <header>
+        <input type="text" id="searchText" />
+        <button id="btn_Search">Search</button>
+        <fieldset>
+          <legend>Select Temp Type</legend>
+          <div>
+            <input
+              type="radio"
+              id="tempTypeC"
+              name="tempType"
+              value="celsius"
+              checked
+            />
+            <label for="tempTypeC">Celsius</label>
+          </div>
+          <div>
+            <input
+              type="radio"
+              id="tempTypeF"
+              name="tempType"
+              value="farenheight"
+            />
+            <label for="tempTypeF">Farenheight</label>
+          </div>
+        </fieldset>
+      </header>
+      <div id="content"></div>
     </div>
     <footer>
-        <img src="../assets/icons/icons8-teddy-bear-48.png"/>
-        <p>A Rudubear website &copy 2026</p>
+      <img src="../assets/icons/icons8-teddy-bear-48.png" />
+      <p>A Rudubear website &copy 2026</p>
     </footer>
-</body>
+  </body>
 </html>
